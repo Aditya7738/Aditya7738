@@ -2,7 +2,7 @@
 
 ### Flutter Developer | Mobile Application Developer | Dart
 
-Flutter Developer with **2.2+ years of professional experience** building and maintaining cross-platform mobile applications for Android and iOS.
+Flutter Developer with **2+ years of professional experience** building and maintaining cross-platform mobile applications for Android and iOS.
 
 I specialize in developing responsive user interfaces, integrating REST APIs, implementing state management, and building reliable production-ready applications. I enjoy solving real-world development challenges, debugging complex issues, and continuously exploring new technologies.
 
