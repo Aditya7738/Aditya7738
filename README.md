@@ -144,7 +144,7 @@ Contributed to a Flutter-based dashboard application developed for internal staf
 I'm always interested in connecting with developers, recruiters, and teams working on exciting mobile application projects.
 
 - **GitHub:** [Aditya7738](https://github.com/Aditya7738)
-- **LinkedIn:** (https://www.linkedin.com/in/aditya-shigwan-11126b209)
+- **LinkedIn:** https://www.linkedin.com/in/aditya-shigwan-11126b209
 - **Email:** aditya.shigwan18@gmail.com
 
 **Open to Flutter Developer opportunities.**
